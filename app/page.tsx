@@ -1,8 +1,6 @@
 import { Hero } from "@/components/landing/hero"
 import { VideoShowcase } from "@/components/landing/video-showcase"
-import { Friction } from "@/components/landing/friction"
 import { BenchCalculator } from "@/components/landing/bench-calculator"
-import { RevenueEngine } from "@/components/landing/revenue-engine"
 import { MidCTA } from "@/components/landing/mid-cta"
 import { Comparison } from "@/components/landing/comparison"
 import { Security } from "@/components/landing/security"
@@ -16,9 +14,7 @@ export default function Home() {
       <MoltenProgress />
       <Hero />
       <VideoShowcase />
-      <Friction />
       <BenchCalculator />
-      <RevenueEngine />
       <MidCTA />
       <Comparison />
       <Security />
